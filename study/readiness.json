@@ -1,0 +1,78 @@
+{
+  "project": "RenoveStade",
+  "scope": "Registre de preuves pour une étude de prefaisabilite; ce registre ne certifie pas la conception.",
+  "criteria": [
+    {
+      "id": "mandate",
+      "title": "Mandat, limites du site et questions de décision approuvés",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "ownership",
+      "title": "Propriété, droits, contrats et option de rachat documentés",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "as_built",
+      "title": "Plans et relevés tel que construit obtenus et vérifiés",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "hazardous_materials",
+      "title": "Inventaire des matières dangereuses et exigences réglementaires établis",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "structure_geotech",
+      "title": "État structural, fondations et données géotechniques évalués",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "networks",
+      "title": "Réseaux, servitudes, accès et gestionnaires cartographiés",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "life_safety",
+      "title": "Incendie, évacuation, accessibilité et opérations évalués",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "alternatives",
+      "title": "Options de référence comparables et exclusions définies",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "lifecycle_cost",
+      "title": "Coûts de cycle de vie et incertitudes documentés",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "independent_review",
+      "title": "Revue indépendante des analyses conceptuelles réalisée",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "consultation",
+      "title": "Consultations et responsabilités de gouvernance documentées",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
+      "id": "decision_gate",
+      "title": "Décision publique poursuivre, modifier ou arrêter consignée",
+      "status": "not_started",
+      "evidence": ""
+    }
+  ]
+}
