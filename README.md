@@ -48,7 +48,7 @@ Les nouveaux PDF ajoutés par l’auteur sont des pages rasterisées sans couche
 
 ## État initial
 
-Les critères sont ouverts; aucune étude indépendante, aucun inventaire de matières dangereuses, aucun relevé « tel que construit », aucun chiffrage comparatif, plan de circulation coté ou autorisation ne sont fournis dans le dépôt. Les dates et chiffres de chantier mentionnés dans le dossier transmis par l’auteur sont conservés comme éléments à vérifier, pas comme faits établis ici.
+Les 20 champs d’admission sont vides; aucune étude indépendante, aucun inventaire de matières dangereuses, aucun relevé « tel que construit », aucun chiffrage comparatif, plan de circulation coté ou autorisation ne sont fournis dans le dépôt. Les dates et chiffres de chantier mentionnés dans le dossier transmis par l’auteur sont conservés comme éléments à vérifier, pas comme faits établis ici.
 
 ## Contributions et prudence
 
