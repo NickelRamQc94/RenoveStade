@@ -13,7 +13,7 @@ Le « Sarcophage Bleu » doit être présenté comme une piste d'identité archi
 
 1. **Élégance sans surcharge.** Une silhouette claire, des proportions cohérentes, une palette limitée et des détails durables. Éviter l'effet de mégastructure opaque ou de décor temporaire permanent.
 2. **Le Stade reste la vedette.** La nouvelle intervention doit encadrer et mettre en valeur l'ouvrage emblématique plutôt que l'effacer. Les vues sur le Stade, la Tour et les accès doivent être étudiées à plusieurs distances.
-3. **Le bleu comme signature, pas comme peinture totale.** Bleu profond, métal satiné, surfaces minérales claires et lumière blanche chaude; accents bleus dynamiques pour les soirées et les événements. Tester la couleur à la lumière du jour, sous la neige et en éclairage nocturne.
+3. **Noir profond et lumière bleue : identité maîtresse.** Le noir — notamment l'intention de métal noir satiné — et la lumière bleue constituent la signature visuelle centrale du SarcophStade. Le bleu doit souligner les lignes, les entrées et la silhouette, avec des scénarios nocturnes élégants plutôt qu'un éclairage uniforme ou éblouissant. Tester le rendu en plein jour, sous la neige, au crépuscule et pendant un spectacle.
 4. **Un lieu accueillant même sans billet.** Prévoir des espaces publics lisibles, des points de repos, des parcours accessibles, des abris raisonnés contre le vent et les intempéries, et une programmation gratuite régulière.
 5. **Quatre saisons montréalaises.** La neige, le gel-dégel, les eaux de fonte, le vent, la chaleur, l'ombre, l'entretien et le déneigement font partie de la conception dès le départ.
 6. **Universel et intuitif.** Parcours sans obstacle, signalétique claire en français et en anglais, repères tactiles et visuels, toilettes accessibles, zones de repos et information adaptée aux personnes ayant différents besoins.
@@ -58,7 +58,7 @@ L'identité proposée repose sur un contraste mesuré entre la masse du Stade, l
 
 - **Forme :** géométrie simple et lisible, lignes horizontales calmes et points d'entrée clairement marqués.
 - **Enveloppe :** comparer des variantes ouvertes, partielles et complètes; évaluer transparence, vues, lumière naturelle, ventilation, condensation, entretien et sécurité incendie avant de choisir.
-- **Palette :** bleu profond, gris minéral, métal satiné et éclairage chaud dans les zones piétonnes. Les couleurs doivent rester lisibles pour les personnes ayant une déficience visuelle.
+- **Palette :** noir profond / métal noir satiné comme masse principale, lignes et accents de lumière bleue comme signature, et asphalte orange du Doe-Down Deck comme contraste au sol. L'éclairage piéton peut rester chaud là où il améliore le confort; la lumière bleue exprime l'identité du bâtiment. Préserver contraste, lisibilité et confort visuel.
 - **Lumière :** scénarios gradués et sobres; éclairage d'orientation au quotidien, scénographie plus expressive les soirs d'événement, limites strictes contre l'éblouissement et les nuisances.
 - **Végétation :** plantations adaptées aux conditions réelles du site, au sel de déglaçage, aux vents et aux cycles de gel-dégel; aucun arbre ne doit être dessiné dans une zone où les volumes de sol, les réseaux ou les charges ne le permettent pas.
 - **Détails :** pièces remplaçables, accès d'inspection et entretien planifié. Éviter de promettre une absence totale de fissures, de maintenance ou de vieillissement.
@@ -112,15 +112,19 @@ L'accueil international doit être traité comme un service complet, pas comme u
 
 ## 8. Le Doe-Down Deck et les zones X/Y : les rendre utiles au public
 
+Le Doe-Down Deck et l'asphalte orange font partie de la vision du projet; ils ne doivent pas disparaître lors de la recherche d'une esthétique plus élégante. Le travail consiste à mieux intégrer leur apparence, leurs usages et leur logique d'entretien dans l'ensemble architectural, tout en distinguant les choix de design des performances qui restent à démontrer.
+
 La plateforme et les corridors techniques ne doivent pas être conçus isolément de l'expérience humaine.
 
-- **Doe-Down Deck :** comparer une place de plain-pied, une plateforme sur appuis indépendants et des interventions localisées. Le choix dépendra des relevés, de la géotechnique, des réseaux, des charges, des coûts et de l'entretien.
+- **Doe-Down Deck :** conserver comme élément central du concept la plateforme/parvis et son asphalte orange distinctif. Étudier ses limites, ses transitions, ses bordures, son drainage, sa texture, son accessibilité et son dialogue avec le SarcophStade noir et bleu. Comparer ensuite les variantes de construction et de fondation selon les relevés, la géotechnique, les réseaux, les charges, les coûts et l'entretien; la préférence de conception ne préjuge pas de la validation technique.
 - **Zone X/Y :** documenter les réseaux, leurs propriétaires, les servitudes, les accès de réparation et les interruptions tolérables. La séparation des réseaux ne garantit pas à elle seule l'absence de panne ou de conflit.
 - **Interfaces publiques/techniques :** protéger les accès d'urgence et les zones de service; éviter les trappes, changements de niveau et obstacles dangereux dans les parcours piétonniers.
 - **Eaux et hiver :** démontrer drainage, gestion de la glace, fonte, neige, sel et nettoyage.
 - **Réversibilité :** préférer, lorsque cela est techniquement pertinent, des composants accessibles et remplaçables plutôt qu'un système impossible à inspecter.
 
 ## 9. Principes de confiance, sécurité et environnement
+
+**Règle de conception : préserver l'intention esthétique noir + lumière bleue, le Doe-Down Deck et l'asphalte orange dans les variantes visuelles et fonctionnelles.** Les études peuvent conduire à modifier la stratigraphie, l'épaisseur, les matériaux ou les détails constructifs, mais toute modification de ces éléments identitaires doit être explicitement montrée et comparée, et non effacée silencieusement.
 
 1. L'amiante et toute autre matière dangereuse exigent un inventaire fiable et une stratégie définie par des spécialistes qualifiés. Une enceinte, une membrane ou une pression négative ne rend pas automatiquement un matériau inoffensif.
 2. Aucune promesse de « charge nulle sur le Stade » sans modèle de structure, analyse des interfaces et revue indépendante.
