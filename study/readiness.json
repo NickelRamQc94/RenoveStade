@@ -45,6 +45,12 @@
       "evidence": ""
     },
     {
+      "id": "public_realm_circulation",
+      "title": "Parvis piéton, boucle de transit et séparation des flux évalués",
+      "status": "not_started",
+      "evidence": ""
+    },
+    {
       "id": "alternatives",
       "title": "Options de référence comparables et exclusions définies",
       "status": "not_started",

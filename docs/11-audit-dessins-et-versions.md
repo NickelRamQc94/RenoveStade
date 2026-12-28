@@ -21,6 +21,20 @@ Les images comportent un filigrane de génération/présentation, et plusieurs c
 | Durée, performance et garantie | Plusieurs pièces annoncent 101 ans, 120–200 % d’élongation, « zéro microfissure » et des résultats énergétiques absolus. | Pas de protocole d’essai, d’assemblage testé, de maintenance, d’incertitude ou de garantie contractuelle correspondante. | Remplacer les promesses par des objectifs à proposer, méthodes d’essai, critères d’acceptation, échéanciers de renouvellement et responsabilités de garantie à convenir. |
 | Estimations financières divergentes | Un texte antérieur proposait 380–470 M$ de coûts et 33–45 M$/an de bénéfices bruts allégués; les nouveaux PDF montrent environ 850 M$, plus de 870 M$ de pertes cumulées sur 50 ans, 50 M$/an de frais historiques, 0 $/an d’entretien et un ROI de 7 ans. | Périmètres, années de dollars, catégories de coûts, revenus nets, hypothèses de fréquentation et sources ne sont pas réconciliés. Plus de 870 M$ sur 50 ans correspond à plus de 17,4 M$/an en moyenne arithmétique, non à 50 M$/an sans autre explication. Une récupération simple de 850 M$ en 7 ans demanderait environ 121,4 M$/an de flux net constant avant actualisation, ce qu’aucune pièce ne démontre. | Refaire une estimation indépendante par option, datée et classée, puis un modèle de coût de cycle de vie avec hypothèses, flux nets, renouvellements, financement, risques et sensibilité; supprimer les revendications de ROI et d’entretien nul d’ici là. |
 
+## Lecture détaillée de la planche « Écosystème du DoeDown Deck »
+
+Cette planche précise le plan de surface que les coupes d’ingénierie ne montraient pas clairement :
+
+- **Orange :** « L’Asphalte Orange (Parvis Piéton) » — c’est le revêtement/couleur de l’espace piéton dans le dessin.
+- **Jaune :** « La Boucle Jaune (Transit Rapide) » — c’est le parcours de transit. **La planche ne l’appelle pas asphalte jaune** et ne spécifie pas la couleur de son matériau de chaussée.
+- **Ambre :** bandes LED pour visibilité nocturne proposées au bord du parcours.
+- **Sous le deck :** « Excavation et “Racines” (39 pouces) — terre noire, sable, gravier compacté », en plus des autres couches du dessin central. Ces libellés visuels restent des hypothèses; le profil, les niveaux et les épaisseurs doivent être réconciliés avec les plans mesurés et l’étude géotechnique.
+- **Vitesses affichées :** « limite de vitesse » 23 km/h pour la zone piétonne et 40 km/h pour la boucle. Ce sont des annotations de concept, non des limites autorisées. La valeur de 23 km/h est ambiguë pour une zone expressément piétonne; ne pas en faire un objectif d’exploitation avant clarification. La vitesse de 40 km/h sur une boucle au milieu d’usagers du Stade exige une étude de sécurité et peut être écartée par les autorités/exploitants.
+- **Offre et économie :** le dessin évoque un « transit gratuit (OET/INR) », petits commerces, café et micro-transactions à 50 cents. Les sigles et l’opérateur ne sont pas définis; la demande, le financement, la capacité, les recettes, les coûts d’exploitation, l’approvisionnement et les effets sur l’accès universel ne sont pas documentés.
+- **Sécurité et accessibilité :** la séparation des flux est représentée graphiquement, mais aucun plan coté ne prouve une séparation physique, des traversées sûres, l’accès des véhicules d’urgence, l’accessibilité, les distances d’arrêt, la visibilité d’hiver ou la capacité événementielle.
+
+En conséquence, le programme d’évaluation ajoute le champ `public_realm_circulation` au gabarit d’admission. Le dessin peut justifier l’étude de deux zones et d’un code couleur; il ne permet pas de confirmer leur géométrie, leur revêtement exact, les vitesses, le transit gratuit ni la viabilité commerciale.
+
 ## Interprétation sûre et crédible à présenter au jury
 
 1. **Conserver comme vision :** une protection extérieure lisible, une plateforme de parvis organisée, un corridor de réseaux coordonné, de nouveaux usages et la résilience à long terme.
@@ -47,7 +61,7 @@ Les noms ci-dessous sont les fichiers déposés par l’auteur. Les PDFs sont ra
 | `sarcophstade_confinement_bain_magique_blueprint.png` | Principe de double coque et confinement | Incompatibilité entre pression, ventilation et claims d’amiante; charges non vérifiées |
 | `mecanisme_powertork_3d_schema.png` | Rendu du mécanisme de toiture | Aucun calcul de couple, freinage, défaillance ou prototype d’essai |
 | `etapes_fabrication_doedown_sarcophstade.png` | Séquence illustrative | Séquence de chantier non validée avec opérations réelles |
-| Image de l’écosystème Doe-Down Deck et autres `IMG_*.png`/`IMG_*.jpeg` | Variantes architecturales, rendus et références de présentation | Les rendus ne donnent ni coordonnées de site ni données dimensionnelles fiables |
+| `Écosystème_du_DoeDown_Deck.png` et autres `IMG_*.png`/`IMG_*.jpeg` | Planche d’écosystème avec parvis piéton orange, boucle jaune, bandes DEL ambre, coupe de couches et éléments d’usage; autres variantes architecturales/rendus | La couleur du parcours jaune ne signifie pas chaussée en asphalte jaune; vitesses, coûts, exploitant, géométrie et dimensionnement ne sont pas validés |
 
 ## Prochaine décision technique
 

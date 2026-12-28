@@ -6,7 +6,7 @@ Le gabarit [`study/evaluation-intake.template.json`](../study/evaluation-intake.
 
 Le script ne lit pas le contenu des rapports, n’authentifie pas les URL ou les pièces jointes, ne juge pas les qualifications de l’auteur, ne calcule pas la capacité d’une structure ou d’un sol et ne décide pas qu’un concept est approuvable. Même un formulaire complet signifie uniquement **admissible à un premier examen externe**. La faisabilité et la sécurité exigent des analyses et avis professionnels propres au site.
 
-## Les 19 champs bloquants
+## Les 20 champs bloquants
 
 Chaque champ doit contenir une valeur concrète décrite avec son périmètre, ses unités si numériques, et au moins une référence du type accepté. « Inconnu », « à confirmer » ou une hypothèse peut être consigné comme tel dans une note, mais ne satisfait pas la preuve nécessaire à une recommandation de faisabilité.
 
@@ -24,6 +24,7 @@ Chaque champ doit contenir une valeur concrète décrite avec son périmètre, s
 | `applicable_code_basis` | Éditions réglementaires, classification d’usage et interprétation confirmées par les professionnels et autorités compétents | `professional_report`, `official_record` |
 | `occupancy_and_operational_program` | Usages, effectifs, événements, horaires, charges opérationnelles et continuité de service | `owner_program`, `official_record` |
 | `fire_egress_and_accessibility` | Stratégie incendie, évacuation, accès d’urgence, parcours accessibles et hypothèses de foule | `professional_report`, `official_record` |
+| `public_realm_circulation` | Plan coté des parcours piétons et transit, mode et exploitant, volumes/vitesses observés, traversées, livraisons, accès d’urgence, opérations hivernales et contrôles de sécurité | `professional_report`, `official_record`, `survey`, `owner_program` |
 | `site_climate_and_design_actions` | Sources climatiques et actions de calcul retenues selon code applicable | `professional_report`, `official_record` |
 | `alternatives_and_reference_case` | Référence sans projet et options réellement comparées sur le même périmètre | `author_brief`, `professional_report` |
 | `envelope_and_materials_performance` | Assemblages complets, fiches, interfaces, vieillissement, feu, humidité et maintenance | `test_report`, `manufacturer_data`, `professional_report` |
@@ -64,4 +65,4 @@ Le rapport ne comporte volontairement pas de score « viable » ni de recommanda
 
 ## Données actuelles du projet
 
-Le gabarit du dépôt contient 19 champs vides et aucun rapport du site. Il n’existe donc pas encore de base suffisante pour approuver le Sarcophage Bleu, le Doe-Down Deck, la Zone X/Y, une stratégie d’amiante, un toit mobile, un coût ou un calendrier. La prochaine étape crédible est l’obtention autorisée des documents du propriétaire et la constitution d’une équipe de préfaisabilité — pas l’affectation de valeurs supposées.
+Le gabarit du dépôt contient 20 champs vides et aucun rapport du site. La planche `Écosystème_du_DoeDown_Deck.png` propose un parvis piéton orange, une boucle jaune de transit, des bandes DEL ambre, des vitesses illustrées de 23 et 40 km/h, un service dit gratuit (« OET/INR ») et des commerces. Le jaune décrit le parcours de transit; la planche ne spécifie pas un revêtement d’asphalte jaune. Les vitesses, sigles, mode de transport, séparation des usagers, exploitation, financement et recettes sont à préciser et à vérifier. Il n’existe donc pas encore de base suffisante pour approuver ces éléments, le Sarcophage Bleu, le Doe-Down Deck, la Zone X/Y, une stratégie d’amiante, un toit mobile, un coût ou un calendrier. La prochaine étape crédible est l’obtention autorisée des documents du propriétaire et la constitution d’une équipe de préfaisabilité — pas l’affectation de valeurs supposées.

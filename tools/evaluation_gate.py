@@ -21,6 +21,12 @@ FIELD_RULES = {
     "applicable_code_basis": {"professional_report", "official_record"},
     "occupancy_and_operational_program": {"owner_program", "official_record"},
     "fire_egress_and_accessibility": {"professional_report", "official_record"},
+    "public_realm_circulation": {
+        "professional_report",
+        "official_record",
+        "survey",
+        "owner_program",
+    },
     "site_climate_and_design_actions": {"professional_report", "official_record"},
     "alternatives_and_reference_case": {"author_brief", "professional_report"},
     "envelope_and_materials_performance": {

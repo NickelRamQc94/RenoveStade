@@ -63,6 +63,11 @@
       "unit": null,
       "source_refs": []
     },
+    "public_realm_circulation": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
     "site_climate_and_design_actions": {
       "value": null,
       "unit": null,

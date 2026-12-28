@@ -38,9 +38,10 @@ Le remplacement ou la démolition n’est ajouté comme option que si le propri�
 | E. Structure et constructibilité | Ingénieur en structure, entrepreneur-conseil | Géométrie relevée, charges, vent/neige/séisme, phasage | Notes de calcul conceptuelles signées et séquence de montage | Chemin des charges, interfaces et cas limites sont revus |
 | F. Architecture industrielle et usages | Architecte, spécialiste exploitation et accessibilité | Flux de foule, événements, livraisons, accès et patrimoine | Programme fonctionnel et plans d’options à même échelle | Accès, évacuation, maintenance et scénarios d’usage sont testés |
 | G. Mécanique, incendie et enveloppe | Ingénieurs mécanique/électricité/protection incendie, physique du bâtiment | Conditions intérieures, taux d’occupation, climat, matériaux | Bilans d’air/énergie/humidité, stratégie feu et détails de principe | Risques de condensation, fumée, évacuation et panne sont traités |
-| H. Zone X/Y | Gestionnaires de réseaux, ingénieurs civils et municipaux | Plans géoréférencés, servitudes, capacités, échéanciers | Plan de corridor avec conflits, accès, séquences et responsabilités | Les exploitants concernés valident leurs interfaces |
-| I. Coûts et cycle de vie | Estimateur indépendant, économiste de projet | Quantités, phasage, marchés, maintenance, usages | Estimation par classe, contingence, TCO et scénarios de sensibilité | Sources, date de dollars et incertitudes sont publiées |
-| J. Revue et décision | Relecteurs indépendants et comité de gouvernance | Tous les livrables et commentaires | Rapport de revue, réponses aux commentaires, décision de jalon | Les réserves majeures sont fermées ou entraînent une révision |
+| H. Parvis et transit | Ingénieur en circulation, urbaniste, accessibilité et exploitant de transit | Relevés, volumes et vitesses, accès d’urgence, traversées, calendrier d’événements | Plan coté par modes avec analyse des conflits et protocole d’éclairage | Vitesse, séparation, traversées, opération hivernale et accès d’urgence sont validés par responsables compétents |
+| I. Zone X/Y | Gestionnaires de réseaux, ingénieurs civils et municipaux | Plans géoréférencés, servitudes, capacités, échéanciers | Plan de corridor avec conflits, accès, séquences et responsabilités | Les exploitants concernés valident leurs interfaces |
+| J. Coûts et cycle de vie | Estimateur indépendant, économiste de projet | Quantités, phasage, marchés, maintenance, usages | Estimation par classe, contingence, TCO et scénarios de sensibilité | Sources, date de dollars et incertitudes sont publiées |
+| K. Revue et décision | Relecteurs indépendants et comité de gouvernance | Tous les livrables et commentaires | Rapport de revue, réponses aux commentaires, décision de jalon | Les réserves majeures sont fermées ou entraînent une révision |
 
 Le concepteur, le vérificateur indépendant et l’autorité d’approbation doivent être distingués. Les rôles ne sont pas attribués dans ce dépôt et ne remplacent pas les exigences légales d’exercice professionnel au Québec.
 
@@ -52,6 +53,7 @@ Toute option comparée doit déclarer :
 - unités SI, conventions de signe, hypothèses, sources et responsable de chaque donnée;
 - charges permanentes, d’usage, climatiques, de montage, d’entretien et accidentelles applicables;
 - scénarios d’exploitation, nombre de jours d’occupation et fermetures;
+- volumes, vitesses observées et plan de circulation séparant marche, transit, livraisons et véhicules d’urgence;
 - coûts dans une même année de dollars, exclusions, contingence et taux d’actualisation;
 - durée d’analyse et cycles de renouvellement, sans assimiler durée d’analyse à garantie;
 - incertitude des intrants, sensibilité des résultats et seuils de décision.
@@ -73,7 +75,7 @@ Les critères ne peuvent être changés après calcul sans enregistrer la raison
 
 ## Hypothèses à ne pas traiter comme exigences confirmées
 
-Les valeurs `−45 °C`, `150 km/h`, `2,5 kPa`, `−15 Pa`, les 34 consoles, les épaisseurs de couches, `U < 0,15 W/(m²·K)`, les délais de déploiement, les charges de plancher, les coûts, le ROI et la garantie de 101 ans proviennent de notes conceptuelles. Elles sont des sujets de validation, pas des critères déjà approuvés. La réglementation applicable et les critères de calcul doivent être déterminés par l’équipe responsable selon l’ouvrage, son usage, l’édition des codes en vigueur et l’autorité compétente.
+Les valeurs `−45 °C`, `150 km/h`, `2,5 kPa`, `−15 Pa`, les 34 consoles, les épaisseurs de couches, `U < 0,15 W/(m²·K)`, les délais de déploiement, les charges de plancher, les vitesses illustrées de 23 et 40 km/h, les coûts, le ROI et la garantie de 101 ans proviennent de notes conceptuelles. Elles sont des sujets de validation, pas des critères déjà approuvés. La réglementation applicable et les critères de calcul doivent être déterminés par l’équipe responsable selon l’ouvrage, son usage, l’édition des codes en vigueur et l’autorité compétente.
 
 ## Format du dossier jury
 
