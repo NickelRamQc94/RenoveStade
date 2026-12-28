@@ -25,6 +25,7 @@
 8. [Annexe technique reçue — à vérifier](docs/08-annexe-technique-a-verifier.md)
 9. [Base de conception et plan de travail interdisciplinaire](docs/09-base-conception-et-plan-travail.md)
 10. [Données minimales et contrôle d’admissibilité à l’évaluation](docs/10-donnees-minimales-evaluation.md)
+11. [Audit des dessins, PDF et contradictions](docs/11-audit-dessins-et-versions.md)
 
 ## Outil exécutable
 
@@ -42,6 +43,8 @@ L’outil lit [`study/readiness.json`](study/readiness.json) et calcule l’avan
 Le calculateur thermique estime les pertes de chaleur par transmission d’une paroi plane à partir des couches saisies et des degrés-jours. Son fichier d’exemple est synthétique, pas une donnée du Stade. Pour des entrées de projet, le fichier doit associer les principales données et chaque couche à une référence de source; le programme vérifie la traçabilité inscrite, pas l’authenticité de la source. Le calcul ignore notamment les ponts thermiques, les infiltrations, la ventilation, les gains solaires et internes, les systèmes mécaniques, l’humidité et l’exploitation; il sert uniquement à vérifier une hypothèse de calcul.
 
 Le [gabarit d’admission d’évaluation](study/evaluation-intake.template.json) et `tools/evaluation_gate.py` contrôlent si les données minimales et des références de types appropriés sont inscrites pour un premier examen externe. Le résultat « package complete » signifie seulement que le formulaire passe ce contrôle de complétude, jamais que les sources sont authentiques ou que le projet est viable, sûr ou approuvé. Le formulaire de base reste volontairement vide tant que des pièces propres au site ne sont pas fournies.
+
+Les nouveaux PDF ajoutés par l’auteur sont des pages rasterisées sans couche de texte exploitable; voir l’[audit des dessins et versions](docs/11-audit-dessins-et-versions.md) pour les variantes, incohérences, affirmations à retirer et limites de l’OCR.
 
 ## État initial
 
