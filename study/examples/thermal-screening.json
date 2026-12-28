@@ -1,0 +1,31 @@
+{
+  "case": "DEMONSTRATION_SYNTHETIQUE_NOT_STADE_DATA",
+  "area_m2": 100.0,
+  "heating_degree_days_K_day": 100.0,
+  "surface_resistances_m2K_W": {
+    "inside": 0.13,
+    "outside": 0.04
+  },
+  "options": [
+    {
+      "id": "demo_reference",
+      "layers": [
+        {
+          "name": "illustrative_layer",
+          "thickness_m": 0.1,
+          "conductivity_W_mK": 0.5
+        }
+      ]
+    },
+    {
+      "id": "demo_added_layer",
+      "layers": [
+        {
+          "name": "illustrative_insulation",
+          "thickness_m": 0.05,
+          "conductivity_W_mK": 0.04
+        }
+      ]
+    }
+  ]
+}

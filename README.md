@@ -23,6 +23,7 @@
 6. [Registre des affirmations, preuves et sources](docs/06-registre-preuves.md)
 7. [Cadre de souveraineté et coalition civique](docs/07-souverainete-coalition.md)
 8. [Annexe technique reçue — à vérifier](docs/08-annexe-technique-a-verifier.md)
+9. [Base de conception et plan de travail interdisciplinaire](docs/09-base-conception-et-plan-travail.md)
 
 ## Outil exécutable
 
@@ -30,10 +31,13 @@ Python 3 suffit; aucune dépendance externe n’est requise.
 
 ```sh
 python3 tools/readiness.py
+python3 tools/thermal_screen.py study/examples/thermal-screening.json
 python3 -m unittest discover -s tests
 ```
 
 L’outil lit [`study/readiness.json`](study/readiness.json) et calcule l’avancement documentaire des critères. Il ne calcule pas la sécurité structurale, ne vérifie pas la validité des pièces justificatives et ne constitue pas une certification. Un critère ne compte comme « accepté » que si son statut est `accepted` et qu’une référence de preuve est inscrite.
+
+Le calculateur thermique estime les pertes de chaleur par transmission d’une paroi plane à partir des couches saisies et des degrés-jours. Son fichier d’exemple est synthétique, pas une donnée du Stade. Pour des entrées de projet, le fichier doit associer les principales données et chaque couche à une référence de source; le programme vérifie la traçabilité inscrite, pas l’authenticité de la source. Le calcul ignore notamment les ponts thermiques, les infiltrations, la ventilation, les gains solaires et internes, les systèmes mécaniques, l’humidité et l’exploitation; il sert uniquement à vérifier une hypothèse de calcul.
 
 ## État initial
 
