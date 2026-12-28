@@ -1,0 +1,103 @@
+{
+  "project": "RenoveStade",
+  "stage": "pre-feasibility intake",
+  "notice": "Blank template. No site data or engineering approval is implied.",
+  "fields": {
+    "decision_question": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "owner_and_operator": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "study_boundary_and_survey": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "existing_condition_records": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "structural_configuration_and_loads": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "foundation_configuration": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "geotechnical_profile_and_groundwater": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "hazardous_materials_inventory": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "utilities_rights_and_access": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "applicable_code_basis": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "occupancy_and_operational_program": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "fire_egress_and_accessibility": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "site_climate_and_design_actions": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "alternatives_and_reference_case": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "envelope_and_materials_performance": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "energy_and_utility_baseline": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "capital_operating_and_lifecycle_cost": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "schedule_and_live_site_constraints": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    },
+    "permits_consultation_and_rights": {
+      "value": null,
+      "unit": null,
+      "source_refs": []
+    }
+  },
+  "sources": []
+}
