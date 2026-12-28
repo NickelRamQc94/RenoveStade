@@ -22,6 +22,7 @@
 5. [Programme de préfaisabilité et critères de décision](docs/05-programme-etude.md)
 6. [Registre des affirmations, preuves et sources](docs/06-registre-preuves.md)
 7. [Cadre de souveraineté et coalition civique](docs/07-souverainete-coalition.md)
+8. [Annexe technique reçue — à vérifier](docs/08-annexe-technique-a-verifier.md)
 
 ## Outil exécutable
 
