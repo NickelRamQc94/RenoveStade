@@ -26,6 +26,7 @@
 9. [Base de conception et plan de travail interdisciplinaire](docs/09-base-conception-et-plan-travail.md)
 10. [Données minimales et contrôle d’admissibilité à l’évaluation](docs/10-donnees-minimales-evaluation.md)
 11. [Audit des dessins, PDF et contradictions](docs/11-audit-dessins-et-versions.md)
+12. [Vision d'expérience visiteur et accueil international](docs/12-vision-experience-internationale.md)
 
 ## Outil exécutable
 
